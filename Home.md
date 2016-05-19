@@ -17,6 +17,7 @@
 * [[igonre사용방법]]
 * [[wiki사용방법]]
 * [[git을 연결해주는 UI]]
+* [[git repository 삭제]]
 
 
 ## HTML
