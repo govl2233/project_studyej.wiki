@@ -1,0 +1,1 @@
+* github -> settings -> 맨 밑에 마지막 delete - repository name 작성 후 삭제 
