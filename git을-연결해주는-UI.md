@@ -21,3 +21,19 @@
 **atom 폴더 삭제**
 
 * 삭제할 파일 오른쪽 클릭 -> remove project folder
+
+## Revert
+* 선택한 곳으로 돌아감
+
+**revert 사용방법** 
+
+ 1. git desk - changes/history - history 클릭 - 수정하고 싶은 곳 클릭 후 revert클릭
+ 2. revert '코멘트' 가 상단에 올라옴 (red color : 변경 전 , green color : 변경 후) 
+ 3.  atom 을 열면 리버트 하기 전과 리버트 한 부분이 같이 나와 수정가능
+
+또는 
+* 되돌리고 싶은 지점까지 순차적으로 revert  클릭 가능 
+
+
+
+
