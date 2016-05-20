@@ -18,6 +18,8 @@
 * [[wiki사용방법]]
 * [[git을 연결해주는 UI]]
 * [[git repository 삭제]]
+* [[06.15.20수업/input]]
+*[[table]]
 
 
 ## HTML
