@@ -85,7 +85,11 @@ ex)
 
  > ex)  < th colspan="4" scope="rowgroup" id="f1" >text< /th >
 
-****
+**headers="id"**
+: 사용자가 읽히고 싶은 순서대로 읽는 역할
+> ex)  < td headers="f1 f24 c44 g11" >text< /td > 
+
+
 
 ****
 
