@@ -8,27 +8,29 @@
 
 # **table**
 
-* 표 < body > tag 안에< table > tag가 들어감
+* 표
+
+ < body > tag 안에< table > tag가 들어감
 * tr : table row : 가로줄 만드는 역할
-* td : table data : 셀을 만드는 역할 ---> **th** 로 변경 : 글씨가 두껍게 **표의제목**으로 변경됨
+* td : table data : 세로줄 (셀) 만드는 역할 ---> **th** 로 변경 : 글씨가 두껍게 **표의제목**으로 변경됨
 * < table > 안에 < tr > 있고 안에 < td >
 
 -------
- < table border="" width="" summary="" > --->summary(표에대한자세한설명) 원래 위치이지만 밑에다 써도됨 (필수요소아님)
+*  < table border="" width="" summary="" > --->summary(표에대한자세한설명) 원래 위치이지만 밑에다 써도됨 (필수요소아님)
 
- < caption > 표의제목 -->★필수요소 (table 태그 안에 caption 이 꼭 있어야함)
+*  < caption > 표의제목 -->★필수요소 (table 태그 안에 caption 이 꼭 있어야함)
 
- < colgroup >   --->  셀에 대한 width 값이나 디자인적 요소를 사용할때 이용(rowgroup 없음 => scpoe에 나오는 colgroup과 다름)
+* < colgroup >   --->  셀에 대한 width 값이나 디자인적 요소를 사용할때 이용(rowgroup 없음 => scpoe에 나오는 colgroup과 다름)
 
- < col width="설정" />
+*  < col width="설정" />
 
-* 웹표준의 접근성 순서
+* 웹표준의 접근성 **순서**
 
-	< thead > : 테이블안의 제목
+1. < thead > : 테이블안의 제목
 
-	< tfoot > : 표의합계/ 표를 만들고 브라우져를 확인하면 맨밑으로 가있는것을 볼수있음/ 필수요소아니라 뺄수 있으며 thead도 마찬가지
+2. < tfoot > : 표의합계- 표를 만들고 브라우져를 확인하면 맨밑으로 가있는것을 볼수있음.(필수요소아니라 뺄수 있으며 thead도 가능)
 
-	< tbody > : 테이블안의 내용
+3. < tbody > : 테이블안의 내용
 
 ex)
 
@@ -48,8 +50,8 @@ ex)
            < tr >  
              < td >text< /td >
            < /tr >
-    < /table >  
- < /body >
+    < /tbody >  
+ < /table >
 
 
 
@@ -75,13 +77,13 @@ ex)
 
 : 읽는방향 ( th 태그안에서만 사용가능 )
 
-**row scope** : 가로로 읽는 방향 (그룹으로 묶인것을 가로로 읽을 땐 scope="rowgroup" 으로 입력) 
-
- > ex)  < th colspan="4" scope="rowgroup" id="f1" >text< /th >
-
 **col scope** : 세로로 읽는 방향 (그룹으로 묶인것을 세로로 읽을 땐 scope="colgroup"으로 입력)
 
 >  ex) < th colspan="4" scope="colgroup" id="f2" >text</th >
+
+**row scope** : 가로로 읽는 방향 (그룹으로 묶인것을 가로로 읽을 땐 scope="rowgroup" 으로 입력) 
+
+ > ex)  < th colspan="4" scope="rowgroup" id="f1" >text< /th >
 
 ****
 
