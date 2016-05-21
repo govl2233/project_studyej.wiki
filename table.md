@@ -1,8 +1,8 @@
 **table**
 
-* 표
-* tr : table row (선)
-* td : table (한칸) ---> th 로 변경 : 글씨가 두껍게 큰제목으로 변경됨
+* 표 < body >안에 table tag가 들어감
+* tr : table row : 가로줄 만드는 역할
+* td : table data : 셀을 만드는 역할 ---> **th** 로 변경 : 글씨가 두껍게 **표의제목**으로 변경됨
 * < table > 안에 < tr > 있고 안에 < td >
 
 * ex)  < table >
