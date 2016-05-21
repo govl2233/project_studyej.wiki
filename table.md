@@ -6,7 +6,7 @@
 * height : 높이를 지정 
 
 
-**table**
+# **table**
 
 * 표 < body > tag 안에< table > tag가 들어감
 * tr : table row : 가로줄 만드는 역할
@@ -54,31 +54,34 @@ ex)
 
 
 ***
-**span**
 
-**colspan** -----< td,td태그에 사용가능 >
+## 셀병합
+ **colspan**
 
->  column span 약자로 셀(가로줄) 병합하는 역할 ( colspan="갯수" )
+: ( td,td태그에 사용가능 )
+
+* column span 약자로 셀(가로줄) 병합하는 역할 ( colspan="갯수" )
 
 >  ex) < th colspan="2" > text < /th >  또는  < td colspan="2" > text < /td > 
 
 **rowspan**
 
-> rowspan으로 셀 (세로줄) 병합하는 역할  ( rowspan="갯수" )
+* rowspan 으로 셀 (세로줄) 병합하는 역할  ( rowspan="갯수" )
 
 > ex) < th rowspan="2" > text </th>  또는  < td rowspan="2 "> text < /td > 
 
 
-**scope** 
+### **scope** 
+
 : 읽는방향 ( th 태그안에서만 사용가능 )
 
-*  row scope : 가로로 읽는 방향 (그룹으로 묶인것을 가로로 읽을 땐 scope="rowgroup" 으로 입력) 
+**row scope** : 가로로 읽는 방향 (그룹으로 묶인것을 가로로 읽을 땐 scope="rowgroup" 으로 입력) 
 
-> ex)  < th colspan="4" scope="rowgroup" id="f1" >text< /th >
+ > ex)  < th colspan="4" scope="rowgroup" id="f1" >text< /th >
 
-* col scope : 세로로 읽는 방향 (그룹으로 묶인것을 세로로 읽을 땐 scope="colgroup"으로 입력)
+**col scope** : 세로로 읽는 방향 (그룹으로 묶인것을 세로로 읽을 땐 scope="colgroup"으로 입력)
 
-> ex) < th colspan="4" scope="colgroup" id="f2" >text</th >
+>  ex) < th colspan="4" scope="colgroup" id="f2" >text</th >
 
 ****
 
