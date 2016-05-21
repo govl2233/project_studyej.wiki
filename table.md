@@ -35,7 +35,7 @@
 ex)
 
 
-  < body > 
+     < body > 
 
      < table border="1" width="100%" summary="세부설명" >  
 
@@ -51,8 +51,8 @@ ex)
              < td >text< /td >
            < /tr >
     < /tbody >  
- < /table >
- < /body >
+    < /table >
+    < /body >
 
 
 
