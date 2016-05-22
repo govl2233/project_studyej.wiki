@@ -61,7 +61,7 @@ ex)
 ## 셀병합
  **colspan**
 
-: ( td,td태그에 사용가능 )
+: ( th,td태그에 사용가능 )
 
 * column span 약자로 셀(가로줄) 병합하는 역할 ( colspan="갯수" )
 
