@@ -201,4 +201,36 @@ a가 30 b 20 이라면 상사 사이의 간격은 30이 된다.
 
 		           background-size:contain; ---> 짧은값을 기준으로 화면에 맞춤
 
+***
+````
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title></title>
+        <style>
+        html,body{height:100%}
+        body{margin:0}
+        div{border:1px #F00 solid; height:100%;
+            background-size:cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .unit1{background-image:url(../images/fimg1.jpg)}
+        .unit2{background-image:url(../images/fimg2.jpg);
+            background-attachment: local; height:300px;
+        }
+        .unit3{background-image:url(../images/fimg3.jpg)}
+        .unit4{background-image:url(../images/fimg4.jpg)}
+        </style>
+    </head>
+    <body>
+        <div class="unit1"></div>
+        <div class="unit2"></div>
+        <div class="unit3"></div>
+        <div class="unit4"></div>
+    </body>
+</html>
+````
+
   
