@@ -7,10 +7,6 @@
 * width : 너비 (가로)
 
    ````
-   <!DOCTYPE html>
-   <html lang="en">
- <head>
-    <meta charset="UTF-8">
     <title>Document</title>
     <style>
        .menu{border:1px #F00 solid;
@@ -28,10 +24,6 @@
 
 <div class="menu">
     <div>
-        <a href="">test</a><br />
-        <a href="">test</a><br />
-        <a href="">test</a><br />
-        <a href="">test</a><br />
         <a href="">test</a><br />
     </div>
 </div>
