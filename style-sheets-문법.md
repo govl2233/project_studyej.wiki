@@ -38,7 +38,7 @@ ex)
 
 **Inline style sheets :  HTML 문서의 ``<body>`` 태그 안에 요소들을 style로 바로 적용시키는 것.**
 
->  style 적용법 : ``<body>`` 태그안에  스타일 요소들을  사용하는 것.
+ style 적용법 : ``<body>`` 태그안에  스타일 요소들을  사용하는 것.
 
  ex) 
 
