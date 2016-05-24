@@ -22,7 +22,7 @@
 * [[table]]
 * [[16.05.23수업/tag-inline]]
 * [[img/link]]
-* [[styles_sheet 문법]]
+* [[style sheets 문법]]
 * [[boxmodel]]
 
 ## HTML
