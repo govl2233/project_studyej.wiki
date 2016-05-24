@@ -31,7 +31,7 @@ ex)
      <body>
         <p>hello world</p>
         <sapn>text</span>
-        <div class="box">text</div>        (class로 이름을 입히는 것은 요소 하나만 적용시키려고)
+        <div class="box">text</div>        (class로 이름을 입히는 것은 어느 특정한  요소 하나만 적용시키려고)
     </body>
 </html>
 ````
