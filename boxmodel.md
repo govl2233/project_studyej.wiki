@@ -13,11 +13,11 @@
         width:350px;
         }
 
-    .menu div{
-              border:1px #F00 solid;
-              width:auto;     ----------------->사이즈에 맞게 자동으로 만들어주는 역할(부모만큼 커지는)
-             margin:20px;
-             }
+ .menu div{
+           border:1px #F00 solid;
+           width:auto;     ----------------->사이즈에 맞게 자동으로 만들어주는 역할(부모만큼 커지는)
+           margin:20px;
+           }
     </style>
  </head>
 <body>
@@ -34,7 +34,7 @@
 1. min-width :  설정한 값 **이하**로 줄어들지 않음
 2. max-width :  설정한 값 **이상**으로 늘어나지 않음
 
-*  height : 높이 (세로)
+*  height : 높이 (세로) (width auto 와 다름- 나의 컨텐츠만큼)
 
 1. min-height  : 설정한 값 까지는 유지 해주되 그 **이상**으로도 늘어남
 2. max-height  : 설정한 값 **까지만** 늘어남
