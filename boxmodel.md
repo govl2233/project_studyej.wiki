@@ -4,5 +4,9 @@
 
 ***
 
+* width 
 
-![박스](박스.jpg)
+: 너비 (가로)
+
+1. min-width 
+2. max-width
