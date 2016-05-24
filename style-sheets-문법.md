@@ -2,16 +2,18 @@
  : 웹문서의 기본적인 스타일을 미리 지정해둔 스타일시트. 문서의 일관성을 유지하고 이용하기 편리하다는 특징이 있음
 
 
-* External style sheets
+* External style sheets 
 
 > 하나의 css 파일로 모든 style적용시킨 것
-: <link rel="stylesheet" href="external.css"> html문서에 css파일을 불러오는것. (rel : 현재 불러오는 언어)
 
-* Internal style sheets
+ex)
 
->HTML 문서의 ``<body>``안에 요소들을 style로 적용 시키는 것.
+ ``<link rel="stylesheet" href="external.css">``-- html문서에 css파일을 불러오는것. (rel : 현재 불러오는 언어)
 
-style 적용법 : ``<head>`` 태그안에  ``<style>`` 태그를 사용하는것.
+
+* Internal style sheets : HTML 문서의 ``<body>``안에 요소들을 style로 적용 시키는 것.
+
+> style 적용법 : ``<head>`` 태그안에  ``<style>`` 태그를 사용하는것.
 
 ex) 
 ````
