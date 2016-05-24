@@ -189,7 +189,9 @@ a가 30 b 20 이라면 상사 사이의 간격은 30이 된다.
 
                                       repeat-y  작은이미지가 세로로 반복되는 기능
 
- *  background-attachment ----------fixed;  (스크롤을 해도 사진은 그대로 있음)
+ *  background-attachment fixed;  (스크롤을 해도 배경이미지 고정)
+
+ *  background-attachment: local;  ----( 스크롤 하면 컨텐츠와 함께 스크롤)
   
  *  background-size:속성값; 
 
@@ -198,3 +200,5 @@ a가 30 b 20 이라면 상사 사이의 간격은 30이 된다.
                            background-size:cover;--->가장 긴값을 기준으로 화면에 맞춤
 
 		           background-size:contain; ---> 짧은값을 기준으로 화면에 맞춤
+
+  
