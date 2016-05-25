@@ -13,18 +13,15 @@
 
 
 
-## Git
+## Git / Class
 
 *  [[Command]]
 *  [[16.05.19 user delete,ignore]]
 *  [[16.05.19 git desk]]
 *  [[16.05.19 git repository delete]]
 *  [[16.05.19 HTML]]
-
-## 수업
-
-* [[06.15.20수업/input]]
-* [[table]]
+*  [[06.15.20 input]]
+*  [[06.15.20 table]]
 * [[16.05.23수업/tag-inline]]
 * [[img/link]]
 * [[style sheets 문법]]
