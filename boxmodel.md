@@ -88,7 +88,7 @@ a가 30 b 20 이라면 상사 사이의 간격은 30이 된다.
  
  *  border-radius:속성값; -----라운드 해주는 역할(규칙-> 시계방향 10px,20px 넣으면 x표시 모양으로 넣어짐
 
- > ex) border-radius:50px/20px;  ----------> (css3에도 적용되고 그외 border속성들은 css2에만 적용됨)
+ > ex) border-radius:50px/20px;  ----------> (css3에만 적용되고 그외 border속성들은 css2에만 적용됨)
 ````
 
 <head>
@@ -136,6 +136,13 @@ a가 30 b 20 이라면 상사 사이의 간격은 30이 된다.
    }
   p { margin:30px 50px 30px 50px; } -----------한번에 사용하는 경우
  ````
+
+* 위드값 계산 margin
+
+{ width: 200px; height: 200px; border: 1px #F00 solid; padding: 10px; margin:15px; }
+
+전체 가로값 = 가로200+ 선굵기2(1+1)+ 안쪽여백20(10+10)+ 밖의여백30(15+15) =254이다
+
 
 ***
 
