@@ -19,8 +19,8 @@
 
 *  [[명령어]]
 *  [[06.15.19 user delete,ignore]]
-* [[git을 연결해주는 UI(git desk)]]
-* [[git repository 삭제]]
+*  [[16.05.19 git desk]]
+*  [[16.05.19 git repository delete]]
 
 ## 수업
 
