@@ -2,7 +2,7 @@
 
 
 
-**emmet install (자동완성)**
+**emmet install** (auto complete)
 
 : Atom file - settings - install 
 
