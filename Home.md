@@ -17,7 +17,7 @@
 
 ## Git 
 
-*  [[명령어]]
+*  [[Command]]
 *  [[16.05.19 user delete,ignore]]
 *  [[16.05.19 git desk]]
 *  [[16.05.19 git repository delete]]
