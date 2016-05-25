@@ -9,7 +9,7 @@
 
 ## Cloud 9
 
-* [[Cloud9 설치방법]]
+* [[Cloud9 install]]
 
 
 
