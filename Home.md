@@ -4,10 +4,8 @@
 ***
 
 ## Atom 
+* [[atom install]]
 
-* [[atom 설치방법]]
-* [[emmet 설치,사용방법]]
-* [[theme 변경방법]]
 
 ## Cloud 9
 
