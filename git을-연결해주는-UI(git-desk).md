@@ -22,7 +22,7 @@
 
 * 삭제할 파일 오른쪽 클릭 -> remove project folder
 
-## Revert
+###Revert
 * 선택한 곳으로 돌아감
 
 **revert 사용방법** 
