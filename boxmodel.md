@@ -189,9 +189,9 @@ a가 30 b 20 이라면 상사 사이의 간격은 30이 된다.
 
                            background-size:auto; (원본이미지 그대로 사용)
 
-                           background-size:cover;--->가장 긴값을 기준으로 화면에 맞춤
+                           background-size:cover;------>화면의 긴값을 기준으로 그림을 맞춤
 
-		           background-size:contain; ---> 짧은값을 기준으로 화면에 맞춤
+		           background-size:contain; --->화면의 짧은값을 기준으로 그림을 맞춤
 
 ***
 ````
