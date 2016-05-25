@@ -18,7 +18,7 @@
 ## Git 
 
 *  [[명령어]]
-*  [[06.15.19수업]]
+*  [[06.15.19 user delete,ignore]]
 * [[git을 연결해주는 UI(git desk)]]
 * [[git repository 삭제]]
 
