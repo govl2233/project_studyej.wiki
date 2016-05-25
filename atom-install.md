@@ -6,6 +6,10 @@
 
 : Atom file - settings - install 
 
+**Atom folder delete**
+
+: delete folder mouse right button-remove project folder
+
 
 **theme**
  
