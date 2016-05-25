@@ -27,6 +27,5 @@
 *  [[16.05.24 CSS style sheets ]]
 *  [[16.05.24 boxmodel]]
 *  [[16.05.25 overflow,float]]
-*  [[float ]]
 *  [[c9.io.layout]]
 
