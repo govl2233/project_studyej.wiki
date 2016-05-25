@@ -22,9 +22,6 @@
 * [[table]]
 * [[16.05.23수업/tag-inline]]
 * [[img/link]]
-
-##CSS
-
 * [[style sheets 문법]]
 * [[boxmodel]]
 
