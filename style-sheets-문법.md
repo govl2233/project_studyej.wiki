@@ -4,7 +4,7 @@
 
 **External style sheets : 하나의 css 파일로 모든 style적용시킨 것**
 
-> ex)  ``<link rel="stylesheet" href="external.css">``-- html문서에 css파일을 불러오는것. (rel : 현재 불러오는 언어)
+> ex)  ``<link rel="stylesheet" href="external.css">``-- html문서에 확장자css파일을 불러오는것. (rel : 현재 불러오는 언어)
 
 
 **Internal style sheets : HTML 문서의 ``<body>``안에 요소들을 style로 적용 시키는 것.**
