@@ -1,3 +1,5 @@
+[[background]]
+
  * background-image:url(파일경로); 
 
             문서 전체의 배경이미지를 지정하려면 <body>를 앞에 널어준다.
